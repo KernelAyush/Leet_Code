@@ -14,6 +14,7 @@
 | [0217-contains-duplicate](https://github.com/KernelAyush/Leet_Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/KernelAyush/Leet_Code/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/KernelAyush/Leet_Code/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/KernelAyush/Leet_Code/tree/master/0383-ransom-note) |
 ## Sorting
 |  |
 | ------- |
@@ -24,6 +25,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/KernelAyush/Leet_Code/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/KernelAyush/Leet_Code/tree/master/0383-ransom-note) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -40,6 +42,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/KernelAyush/Leet_Code/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/KernelAyush/Leet_Code/tree/master/0383-ransom-note) |
 ## Quickselect
 |  |
 | ------- |
