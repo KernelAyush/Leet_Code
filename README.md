@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/KernelAyush/Leet_Code/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/KernelAyush/Leet_Code/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/KernelAyush/Leet_Code/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/KernelAyush/Leet_Code/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
 |  |
@@ -54,4 +55,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/KernelAyush/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/KernelAyush/Leet_Code/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
