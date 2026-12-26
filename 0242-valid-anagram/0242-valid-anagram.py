@@ -1,19 +1,9 @@
+from collections import Counter
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):
             return False
-
-        count_s = {}
-        count_t = {}
-
-        for letter in s: 
-            count_s[letter] = count_s.get(letter, 0) + 1
-
-        for letter in t: 
-            count_t[letter] = count_t.get(letter, 0) + 1
-
-
+        count_s = Counter(s)
+        count_t = Counter(t)
+ 
         return count_s == count_t
-        
-
-        
