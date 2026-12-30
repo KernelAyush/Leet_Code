@@ -117,4 +117,12 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KernelAyush/Leet_Code/tree/master/0003-longest-substring-without-repeating-characters) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/KernelAyush/Leet_Code/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/KernelAyush/Leet_Code/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
