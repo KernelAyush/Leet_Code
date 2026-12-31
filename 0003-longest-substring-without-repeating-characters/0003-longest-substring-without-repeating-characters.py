@@ -10,4 +10,4 @@ class Solution:
                 left += 1
             seen.add(s[right])
             result = max(result, right - left + 1)
-        return result
+        return result 
